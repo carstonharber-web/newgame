@@ -1,0 +1,95 @@
+# Based on https://github.com/gitattributes/gitattributes/blob/master/Unity.gitattributes
+
+[attr]lfs        filter=lfs diff=lfs merge=lfs -text
+[attr]unity-json text eol=lf linguist-language=json
+# text=auto, so that .asset files Unity stores as binary are left untouched
+[attr]unity-yaml text=auto eol=lf merge=unityyamlmerge linguist-language=yaml
+
+* text=auto
+
+# Code
+*.cs        text diff=csharp
+*.shader    text
+*.cginc     text
+*.hlsl      text
+*.compute   text
+*.uss       text
+*.tss       text
+*.uxml      text
+
+# Unity JSON
+*.asmdef         unity-json
+*.asmref         unity-json
+*.inputactions   unity-json
+*.shadergraph    unity-json
+*.shadersubgraph unity-json
+
+# Unity YAML
+*.anim               unity-yaml
+*.asset              unity-yaml
+*.controller         unity-yaml
+*.fontsettings       unity-yaml
+*.lighting           unity-yaml
+*.mask               unity-yaml
+*.mat                unity-yaml
+*.meta               unity-yaml
+*.mixer              unity-yaml
+*.overrideController unity-yaml
+*.physicMaterial     unity-yaml
+*.physicsMaterial    unity-yaml
+*.physicsMaterial2D  unity-yaml
+*.playable           unity-yaml
+*.prefab             unity-yaml
+*.preset             unity-yaml
+*.renderTexture      unity-yaml
+*.scenetemplate      unity-yaml
+*.shadervariants     unity-yaml
+*.signal             unity-yaml
+*.spriteatlas        unity-yaml
+*.spriteatlasv2      unity-yaml
+*.terrainlayer       unity-yaml
+*.unity              unity-yaml
+LightingData.asset   binary
+
+Packages/packages-lock.json linguist-generated
+
+# Large binary files, stored with Git LFS
+*.[pP][nN][gG] lfs
+*.[jJ][pP][gG] lfs
+*.[jJ][pP][eE][gG] lfs
+*.[gG][iI][fF] lfs
+*.[bB][mM][pP] lfs
+*.[tT][gG][aA] lfs
+*.[tT][iI][fF] lfs
+*.[tT][iI][fF][fF] lfs
+*.[pP][sS][dD] lfs
+*.[eE][xX][rR] lfs
+*.[hH][dD][rR] lfs
+*.[wW][eE][bB][pP] lfs
+*.[wW][aA][vV] lfs
+*.[mM][pP]3 lfs
+*.[oO][gG][gG] lfs
+*.[aA][iI][fF] lfs
+*.[aA][iI][fF][fF] lfs
+*.[fF][lL][aA][cC] lfs
+*.[mM][pP]4 lfs
+*.[mM][oO][vV] lfs
+*.[wW][eE][bB][mM] lfs
+*.[aA][vV][iI] lfs
+*.[fF][bB][xX] lfs
+*.[oO][bB][jJ] lfs
+*.[bB][lL][eE][nN][dD] lfs
+*.[dD][aA][eE] lfs
+*.[gG][lL][bB] lfs
+*.3[dD][sS] lfs
+*.[mM][aA][xX] lfs
+*.[tT][tT][fF] lfs
+*.[oO][tT][fF] lfs
+*.[dD][lL][lL] lfs
+*.[sS][oO] lfs
+*.[dD][yY][lL][iI][bB] lfs
+*.[aA] lfs
+*.[zZ][iI][pP] lfs
+*.7[zZ] lfs
+*.[rR][aA][rR] lfs
+*.[pP][dD][fF] lfs
